@@ -4,7 +4,7 @@
 
 I build production backends and full-stack apps with **Node.js, NestJS and TypeScript on AWS**, and LLM applications in **Python**: RAG systems, LangGraph agents with human approval, and MCP servers. I have 4 years of experience shipping serverless microservices, queue-based pipelines, multi-database backends and Angular/React front ends. I'm currently pursuing an **M.Tech in AI & ML at BITS Pilani**.
 
-🟢 **Open to full-time AI Engineer / Full Stack Engineer roles** in Ahmedabad, Gandhinagar and GIFT City (or remote).
+🟢 **Open to full-time AI Engineer / Full Stack Engineer roles.**
 
 ---
 
